@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Photo Gallery</title>
+<style>
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+  text-align: center;
+}
+
+
+
+#gallery {
+  width: 600px;
+  margin: 200px auto;
+  transition: 0.3s;
+}
+
+#gallery:hover {
+  transform: skew(-10deg);
+}
+
+.pic {
+  width: 150px;
+  height: 150px;
+  margin: 10px;
+  cursor: pointer;
+  border: 2px solid black;
+}
+.pic:active {
+  opacity: 0.7;
+  transform: scale(2);
+}
+
+
+</style>
+</head>
+<body>
+
+
+
+<div id="gallery">
+  <img class="pic" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Crect width='150' height='150' fill='red'/%3E%3C/svg%3E" onclick="makeBig(this)">
+  <img class="pic" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Crect width='150' height='150' fill='green'/%3E%3C/svg%3E" onclick="makeBig(this)">
+  <img class="pic" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Crect width='150' height='150' fill='blue'/%3E%3C/svg%3E" onclick="makeBig(this)">
+  <img class="pic" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Crect width='150' height='150' fill='yellow'/%3E%3C/svg%3E" onclick="makeBig(this)">
+  <img class="pic" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Crect width='150' height='150' fill='magenta'/%3E%3C/svg%3E" onclick="makeBig(this)">
+  <img class="pic" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Crect width='150' height='150' fill='cyan'/%3E%3C/svg%3E" onclick="makeBig(this)">
+</div>
+
+
+
+</body>
+</html>
